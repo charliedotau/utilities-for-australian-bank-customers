@@ -79,6 +79,8 @@ In this situation, the fallback is to use the list below.
 
 ## Steps 
 
+1. **provide a PDF count.** Give the user a count of how many PDF files are in the source folder.  This will help with reconciling with the log file at the end. 
+
 1. ask where the source folder is. We'll refer to this as `source_path`
 
 1. ask where the destination folder is.  We'll refer to this as `destination_path`
